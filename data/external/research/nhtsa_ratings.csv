@@ -1,11 +1,4 @@
 make,model_year,model,variant,overall,frontal,side,rollover
-tesla,2024,CYBERTRUCK,2024 Tesla Cybertruck PU/CC AWD,5,5,5,4
-tesla,2024,MODEL 3,2024 Tesla Model 3 4 DR AWD,Not Rated,Not Rated,Not Rated,Not Rated
-tesla,2024,MODEL 3,2024 Tesla Model 3 4 DR RWD,Not Rated,Not Rated,Not Rated,Not Rated
-tesla,2024,MODEL S (ALL VARIANTS),2024 Tesla Model S (All Variants) 5 HB AWD,Not Rated,Not Rated,Not Rated,5
-tesla,2024,MODEL X (ALL VARIANTS),2024 Tesla Model X (All Variants) SUV AWD,Not Rated,Not Rated,Not Rated,5
-tesla,2024,MODEL Y (All Variants),2024 Tesla Model Y (All Variants) SUV AWD,5,5,5,5
-tesla,2024,MODEL Y RWD,2024 Tesla Model Y RWD SUV RWD,5,5,5,5
 tesla,2025,CYBERTRUCK (ALL VARIANTS),2025 TESLA CYBERTRUCK (ALL VARIANTS) PU/CC  AWD,5,5,5,4
 tesla,2025,CYBERTRUCK (ALL VARIANTS),2025 Tesla Cybertruck (All Variants) PU/CC AWD Early Release,5,5,5,4
 tesla,2025,MODEL 3 (ALL VARIANTS),2025 Tesla Model 3 (All variants) 4 DR AWD,Not Rated,Not Rated,Not Rated,Not Rated
@@ -32,11 +25,6 @@ tesla,2027,MODEL 3,2027 TESLA MODEL 3 4 DR BEV RWD,Not Rated,Not Rated,Not Rated
 tesla,2027,MODEL Y,2027 TESLA MODEL Y SUV BEV RWD,5,5,5,5
 tesla,2027,MODEL Y,2027 TESLA MODEL Y SUV BEV AWD,5,5,5,5
 tesla,2027,MODEL Y L,2027 TESLA MODEL Y L SUV BEV AWD,Not Rated,Not Rated,Not Rated,Not Rated
-rivian,2024,EDV 500,2024 Rivian EDV 500 CV FWD,Not Rated,Not Rated,Not Rated,Not Rated
-rivian,2024,EDV 700,2024 Rivian EDV 700 CV FWD,Not Rated,Not Rated,Not Rated,Not Rated
-rivian,2024,R1S,2024 Rivian R1S SUV AWD,Not Rated,Not Rated,Not Rated,4
-rivian,2024,R1T,2024 Rivian R1T PU/CC AWD,Not Rated,Not Rated,Not Rated,Not Rated
-rivian,2024,RCV-DELIVERY 500,2024 Rivian RCV-Delivery 500 CV FWD,Not Rated,Not Rated,Not Rated,Not Rated
 rivian,2025,EDV 500,2025 Rivian EDV 500 CV FWD,Not Rated,Not Rated,Not Rated,Not Rated
 rivian,2025,EDV 700,2025 Rivian EDV 700 CV FWD,Not Rated,Not Rated,Not Rated,Not Rated
 rivian,2025,R1S,2025 Rivian R1S SUV AWD,Not Rated,Not Rated,Not Rated,Not Rated
@@ -57,8 +45,6 @@ rivian,2027,R1T,2027 RIVIAN R1T PU/CC BEV AWD,5,4,5,4
 rivian,2027,R2,2027 RIVIAN R2 SUV BEV AWD,Not Rated,Not Rated,Not Rated,Not Rated
 rivian,2027,RCV-DELIVERY 500,2027 RIVIAN RCV-DELIVERY 500 CV BEV FWD,Not Rated,Not Rated,Not Rated,Not Rated
 rivian,2027,RCV-DELIVERY 700,2027 RIVIAN RCV-DELIVERY 700 CV BEV FWD,Not Rated,Not Rated,Not Rated,Not Rated
-lucid,2024,AIR,2024 Lucid Air 4 DR AWD,5,5,5,5
-lucid,2024,AIR,2024 Lucid Air 4 DR RWD,5,5,5,5
 lucid,2025,AIR,2025 Lucid Air 4 DR AWD,5,5,5,5
 lucid,2025,AIR,2025 Lucid Air 4 DR RWD,5,5,5,5
 lucid,2026,AIR,2026 LUCID AIR 4 DR BEV AWD,5,5,5,5
